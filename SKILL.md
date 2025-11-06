@@ -1,3 +1,8 @@
+---
+name: prd-creation-assistant
+description: Creates comprehensive Product Requirements Documents through structured questioning. Use when planning new products or features that need detailed technical specifications.
+---
+
 # PRD Creation Assistant
 
 A comprehensive Product Requirements Document (PRD) creator that leverages MCP servers and Claude's thinking capabilities to help you plan and document your products effectively.
